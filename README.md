@@ -1,229 +1,107 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1A3A5C&height=200&section=header&text=Lucas%20Vieira&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Dados%20%7C%20Automa%C3%A7%C3%A3o%20%7C%20Integra%C3%A7%C3%B5es%20%7C%20IA&descAlignY=58&descColor=7ecef4" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3B4DFF&height=190&section=header&text=Lucas%20Vieira&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=Ci%C3%AAncia%20de%20Dados%20%7C%20Estat%C3%ADstica%20%7C%20Machine%20Learning&descAlignY=56&descColor=E8ECFF" />
 
-# Olá! Eu transformo processos manuais em fluxos de dados automatizados 👋
+### Cientista de dados: transformo dados públicos e de negócio em análises, modelos e relatórios que ajudam a decidir
 
-**Analista de Dados e Automação** com experiência em produção: integrações entre sistemas, pipelines, dashboards e agentes de IA que rodam todos os dias resolvendo problemas reais de negócio.
-
+[![Portfólio](https://img.shields.io/badge/Portfólio-3B4DFF?style=for-the-badge&logo=vercel&logoColor=white)](https://lucasvieira-dados.vercel.app/cientista-de-dados)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasvieiradf/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luc4s.vieir4.g@gmail.com)
-![Brasília](https://img.shields.io/badge/Brasília_DF-Híbrido_|_Remoto-1A3A5C?style=for-the-badge)
+![Brasília](https://img.shields.io/badge/Brasília_DF-Presencial_|_Híbrido_|_Remoto-5B6170?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🧭 Sobre mim
+## Sobre mim
 
-Comecei resolvendo problemas do dia a dia com planilhas e automações, e descobri que o que mais gosto é **fazer os dados fluírem sozinhos**: sair de um sistema, passar por regras de negócio, chegar limpos em outro lugar e virar decisão.
+Bacharel em **Ciência da Computação** (UDF, 2026), com **mais de 2 anos trabalhando com dados**. Faço análise exploratória, estatística aplicada e modelos preditivos com **R, Python e SQL**, a partir de bancos, APIs e coleta automatizada na web. Gosto de entregar o resultado pronto para quem decide: relatório em PDF gerado por código, dashboard ou API.
 
-Hoje trabalho com **Python, SQL, APIs, n8n e Power BI**, construo **agentes de IA** usados em atendimento real e atuo em um **projeto tributário** ligado à Reforma Tributária, com regras fiscais, NCM e grandes volumes de dados.
-
-Também desenvolvo em **Java com Spring Boot**, o que me dá base sólida em APIs REST, segurança e boas práticas de engenharia de software.
-
-> 🎯 **Busco oportunidades em:** Automação de Dados · Engenharia de Dados · Integrações · IA aplicada
+- 📊 **Hoje:** dados e automação na Alldax Contabilidade (Grupo 3SA): análises estatísticas, bases fiscais da Reforma Tributária e painéis em Power BI
+- 🏥 **Antes:** analista de dados e automação na GEAP Autogestão em Saúde: Databricks, SQL Server, Python e APIs de coleta
+- 🎯 **Busco:** vagas de **Cientista de Dados / Analista de Dados**
 
 ---
 
-## 🏭 Em produção, de verdade
+## Projetos de ciência de dados
 
-Antes dos projetos de portfólio, o que já roda no mundo real:
-
-| Onde | O que eu construí | Stack |
-|---|---|---|
-| **Projeto tributário** | Estruturação de dados fiscais (NCM, CEST, ST) e apoio à adequação à Reforma Tributária (IBS/CBS) | Python · SQL · Excel |
-| **Clínicas (String System)** | Agentes de IA que atendem e agendam pacientes, integrados aos sistemas da clínica | n8n · LLMs · APIs · Supabase |
-| **Automações** | +15 automações eliminando tarefas manuais e integrando sistemas via API e webhooks | n8n · Power Automate · Python |
-| **BI e monitoramento** | +10 dashboards para decisão de negócio e monitoramento de infraestrutura | Power BI · Grafana · Zabbix |
-
-<sub>*Detalhes de clientes e dados internos são confidenciais; os projetos abaixo mostram as mesmas técnicas com dados públicos ou sintéticos.*</sub>
-
----
-
-## 🚀 Projeto em Destaque — Hub de Integração
-
-> **A espinha dorsal de dados de uma empresa**, construída do zero: integra ERP em Oracle, APIs REST, webhooks e arquivos legados, com ELT em camadas, PL/SQL, Airflow, observabilidade e base pronta para IA.
-
-```
-📌 O problema: sistemas que não conversam, relatórios montados à mão e cargas lentas.
-📌 A solução: integrações idempotentes, pipelines orquestrados e rotinas analíticas automáticas.
-📌 O resultado: medido antes e depois, com cada gargalo documentado.
-```
-
-| Capacidade | Como foi feito |
-|---|---|
-| Integração com APIs REST | Python · paginação · retry com backoff · limite de requisições |
-| Webhooks confiáveis | FastAPI · assinatura HMAC · inbox idempotente · dead letter queue |
-| Arquivos legados | SFTP · validação · quarentena de linhas inválidas |
-| ETL/ELT em camadas | raw → stg → dw · cargas incrementais · `MERGE` |
-| Regras no banco | PL/SQL · `BULK COLLECT` / `FORALL` · testes com utPLSQL |
-| Orquestração | Apache Airflow · dependências · backfill · SLA |
-| Otimização | Planos de execução · particionamento · benchmark antes × depois |
-| Observabilidade | Prometheus · Grafana · alertas · qualidade de dados |
-| Governança | Linhagem da origem ao relatório · auditoria de erros |
-| Base para IA | Camada curada · dicionário de dados · busca vetorial no Oracle 23ai |
-
-🟡 **Em construção** — acompanhe a evolução semana a semana no [LinkedIn](https://www.linkedin.com/in/lucasvieiradf/).
-🔗 [Ver repositório »](https://github.com/SEU-USUARIO/hub-de-integracao)
-
----
-
-## 📂 Projetos
-
-**Legenda:** 🟢 concluído · 🟡 em construção · ⚪ próximo da fila
-
-### 🔄 Dados, Automação e Integração
-
-| Projeto | O que resolve | Stack | Status |
+| Projeto | Pergunta que responde | Técnicas | Stack |
 |---|---|---|---|
-| [Hub de Integração](https://github.com/SEU-USUARIO/hub-de-integracao) | Integra ERP, APIs, webhooks e arquivos com ELT, PL/SQL e observabilidade | Python · Oracle · Airflow · Docker | 🟡 |
-| Time de Dados em uma Caixa | Plataforma de dados completa: ingestão, dbt, camada semântica e analista de IA | Python · dbt · DuckDB · Prefect | ⚪ |
+| 📄 [**Relatório estatístico automatizado**](https://github.com/lucasvieirapcr/relatorio-sobrevivencia-empresas) | Quantas empresas brasileiras sobrevivem e por quanto tempo? | Curvas de sobrevivência, IC 95%, teste de diferença de proporções, ajuste Weibull | R · knitr · LaTeX · ggplot2 · Docker · cron |
+| 🤖 [**Assistente da LC 123/2006**](https://github.com/lucasvieirapcr/assistente-lc123) | O que a lei do Simples Nacional diz sobre a minha dúvida? | RAG, busca híbrida BM25 + semântica, avaliação com perguntas de teste | Python · NLP · LangGraph · FastAPI · Docker |
+| 📈 [Sobrevivência das empresas (IBGE)](https://lucasvieira-dados.vercel.app/cientista-de-dados) | Em que setor e porte uma empresa fecha mais cedo? | Análise de sobrevivência, regressão, vida mediana | R · API do SIDRA |
+| 🧮 [Previsão de inadimplência](https://lucasvieira-dados.vercel.app/cientista-de-dados) | Quem tem mais risco de não pagar um empréstimo? | EDA, seleção de variáveis, Random Forest, métricas de classificação | Python · Pandas · Scikit-Learn |
+| 🧪 [Teste de impacto](https://lucasvieira-dados.vercel.app/cientista-de-dados) | Uma ação mudou mesmo o resultado ou foi acaso? | Teste t de Welch, intervalo de confiança, d de Cohen | Python |
+| 🗂️ [Segmentação de clientes](https://lucasvieira-dados.vercel.app/cientista-de-dados) | Que grupos de clientes existem na base? | k-means++, regressão | Python · Scikit-Learn |
+| 📊 [Dashboards em Power BI](https://lucasvieira-dados.vercel.app/cientista-de-dados) | Como estão vendas, DRE e finanças? | Modelagem, medidas DAX, metas e indicadores | Power BI · DAX · SQL Server |
 
-### 🤖 IA Aplicada
+### Destaque: relatório que se escreve sozinho
 
-| Projeto | O que resolve | Stack | Status |
-|---|---|---|---|
-| Assistente de Normativos | RAG com LLMs open source locais sobre regulação pública, com citações verificadas e auditoria | Python · Ollama · pgvector | ⚪ |
+O R lê a API do IBGE, ajusta os modelos e faz os testes; o **knitr** escreve cada número, tabela e gráfico dentro do texto; o **LaTeX** monta o PDF. Um script no cron gera uma versão nova por mês, sem ninguém copiar números à mão.
 
-### ☕ Back-End Java
+> Coorte de 2017: **76,2%** das empresas seguem ativas após 1 ano e **37,3%** após 5 anos. Empresas maiores sobrevivem **25 pontos percentuais** a mais (IC 95%: 22,6 a 27,4; p < 0,001).
 
-| Projeto | O que resolve | Stack | Status |
-|---|---|---|---|
-| [SEA — Gestão de Clientes](https://github.com/SEU-USUARIO/sea-clientes-backend) | API REST com JWT, perfis de acesso, validação de CPF e integração ViaCEP | Java · Spring Boot · Spring Security · JPA | 🟢 |
+### Destaque: assistente com avaliação medida
 
-<details>
-<summary><b>🔎 Detalhes do SEA — Gestão de Clientes</b></summary>
-<br>
-
-| Funcionalidade | Tecnologia |
-|---|---|
-| API REST com CRUD completo | Spring Boot + Spring Web |
-| Autenticação com token JWT | Spring Security + jjwt |
-| Controle de permissões por perfil | Spring Security (ADMIN / PADRÃO) |
-| Validação de dados (CPF, e-mail, CEP) | Bean Validation |
-| Persistência | Spring Data JPA + Hibernate · H2 (dev) / MySQL (prod) |
-| Integração com API externa | ViaCEP via RestTemplate |
-| Tratamento centralizado de erros | `@RestControllerAdvice` |
-
-- ✅ Validação do algoritmo oficial de CPF
-- ✅ Dados sensíveis armazenados com segurança e exibidos mascarados
-- ✅ Controle de acesso por papel: admin gerencia, padrão visualiza
-- ✅ Exclusão em cascata de telefones e e-mails vinculados
-- ✅ CORS configurado para integração com front-end
-
-</details>
+Respostas sempre com o artigo citado e recusa quando a lei não responde. A avaliação automática compara as buscas: **BM25 60%**, **semântica 95%** e **híbrida 100%** de acerto na recuperação, com **100% de recusas corretas**.
 
 ---
 
-## 🛠️ Stack & Ferramentas
+## Tecnologias
 
-### 🐍 Dados & Automação (foco atual)
+**Linguagens e análise**<br>
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=microsoft-power-automate&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### 🗄️ Bancos de Dados & Cloud
-![Oracle](https://img.shields.io/badge/Oracle_|_PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Estatística e machine learning**<br>
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**Relatórios e visualização**<br>
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![knitr](https://img.shields.io/badge/knitr-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![ggplot2](https://img.shields.io/badge/ggplot2-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+
+**Dados e bancos**<br>
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
-### 🤖 IA
-![LLMs](https://img.shields.io/badge/LLMs_&_Agentes-1A3A5C?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-7ecef4?style=for-the-badge&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+**IA generativa e NLP**<br>
+![LLMs](https://img.shields.io/badge/LLMs-3B4DFF?style=for-the-badge&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_e_busca_híbrida-5B6170?style=for-the-badge&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
-### 📊 BI & Observabilidade
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-### 🧰 Engenharia
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**Ambiente**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_·_Bash_·_cron-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ---
 
-## ⚙️ Como eu trabalho
+## Como eu trabalho
 
-```python
-# Meu pipeline de carreira, orquestrado diariamente 🗓️
-
-entender_o_problema   = Task("Mapear o processo antes de escrever código")
-automatizar           = Task("Integrar sistemas via APIs, webhooks e arquivos")
-garantir_qualidade    = Task("Testes, idempotência e dados que batem com a origem")
-observar              = Task("Logs, métricas e alertas antes do usuário perceber")
-documentar            = Task("README, decisões registradas e runbook")
-gerar_valor           = Task("Horas economizadas e decisões melhores para o negócio")
-
-(
-    entender_o_problema
-    >> automatizar
-    >> garantir_qualidade
-    >> observar
-    >> documentar
-    >> gerar_valor
-)
-```
-
-**Princípios que levo para todo projeto:**
-- 🔁 **Idempotência** — rodar duas vezes nunca pode duplicar ou quebrar nada
-- 👀 **Observabilidade** — se não dá para medir, não dá para confiar
-- 🧾 **Rastreabilidade** — todo número tem que poder ser explicado até a origem
-- 🛡️ **Dados sensíveis protegidos** — LGPD desde o desenho, não como remendo
-- 📏 **Resultado medido** — antes e depois, em números
-
----
-
-## 🧠 Roadmap de estudos
-
-| ✅ No dia a dia | 📚 Estudando agora | 🔜 Próximos passos |
-|---|---|---|
-| Python para dados e APIs | Oracle e PL/SQL | dbt e camada semântica |
-| SQL (SQL Server, MySQL) | Apache Airflow | Kafka e streaming |
-| n8n e Power Automate | Docker | Cloud (Oracle Cloud / AWS) |
-| Power BI | Testes de dados e de código | MLOps |
-| Agentes de IA e RAG | Observabilidade com Prometheus | Avaliação de LLMs |
-| Java + Spring Boot | | |
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 💡 Por que conversar comigo
-
-- **Já entreguei em produção** — automações, dashboards e agentes de IA usados por pessoas reais todos os dias
-- **Entendo o negócio** — fiscal, saúde e atendimento me ensinaram a traduzir regras complexas em sistemas
-- **Construo do começo ao fim** — da extração na fonte ao relatório na mão de quem decide
-- **Comunico bem** — documentação clara e dashboards que qualquer gestor entende
+1. **Começo pela pergunta de negócio**, não pelo modelo
+2. **Conheço os dados antes de modelar**: análise exploratória, qualidade e vieses
+3. **Escolho o método mais simples que responde bem** e mostro a incerteza (intervalos, testes, métricas)
+4. **Automatizo o que se repete**: o relatório do mês seguinte sai sozinho
+5. **Explico o resultado em linguagem de gestor**, com o número que importa em destaque
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1A3A5C&height=120&section=footer&fontColor=ffffff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3B4DFF&height=110&section=footer" />
 
-*Aberto a oportunidades em **Automação de Dados, Engenharia de Dados, Integrações e IA aplicada** — Brasília / Híbrido / Remoto*
+*Aberto a oportunidades em **Ciência de Dados e Análise de Dados**: Brasília, híbrido ou remoto*
 
 </div>
