@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3B4DFF&height=190&section=header&text=Lucas%20Vieira&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=Ci%C3%AAncia%20de%20Dados%20%7C%20Estat%C3%ADstica%20%7C%20Machine%20Learning&descAlignY=56&descColor=E8ECFF" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3B4DFF&height=190&section=header&text=Lucas%20Vieira&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=Ci%C3%AAncia%20de%20Dados%20%7C%20Analista%20de%20Dados%20e%20Automa%C3%A7%C3%B5es&descAlignY=56&descColor=E8ECFF" />
 
-### Cientista de dados: transformo dados públicos e de negócio em análises, modelos e relatórios que ajudam a decidir
+### Ciência de Dados · Analista de Dados e Automações
+
+Transformo dados públicos e de negócio em análises, modelos, automações e relatórios que ajudam a decidir
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-3B4DFF?style=for-the-badge&logo=vercel&logoColor=white)](https://lucasvieira-dados.vercel.app/cientista-de-dados)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasvieiradf/)
@@ -19,7 +21,7 @@ Bacharel em **Ciência da Computação** (UDF, 2026), com **mais de 2 anos traba
 
 - 📊 **Hoje:** dados e automação na Alldax Contabilidade (Grupo 3SA): análises estatísticas, bases fiscais da Reforma Tributária e painéis em Power BI
 - 🏥 **Antes:** analista de dados e automação na GEAP Autogestão em Saúde: Databricks, SQL Server, Python e APIs de coleta
-- 🎯 **Busco:** vagas de **Cientista de Dados / Analista de Dados**
+- 🎯 **Busco:** vagas de **Ciência de Dados** e **Analista de Dados e Automações**
 
 ---
 
@@ -102,6 +104,6 @@ Respostas sempre com o artigo citado e recusa quando a lei não responde. A aval
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3B4DFF&height=110&section=footer" />
 
-*Aberto a oportunidades em **Ciência de Dados e Análise de Dados**: Brasília, híbrido ou remoto*
+*Aberto a oportunidades em **Ciência de Dados** e **Analista de Dados e Automações**: Brasília, híbrido ou remoto*
 
 </div>
