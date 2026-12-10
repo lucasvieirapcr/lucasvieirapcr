@@ -42,6 +42,16 @@ Bacharel em **Ciência da Computação** (UDF, 2026), com **mais de 2 anos traba
 | 🗂️ [Segmentação de clientes](https://lucasvieira-dados.vercel.app/cientista-de-dados) | Que grupos de clientes existem na base? | k-means++, regressão | Python · Scikit-Learn |
 | 🛒 [Vendas no marketplace Wish](https://lucasvieira-dados.vercel.app/data-science) | Que fatores fazem um produto vender mais? | Análise exploratória e de correlação | Python · Pandas · Matplotlib · Seaborn |
 
+#### Destaque: relatório que se escreve sozinho
+
+O R lê a API do IBGE, ajusta os modelos e faz os testes; o **knitr** escreve cada número, tabela e gráfico dentro do texto; o **LaTeX** monta o PDF. Um script no cron gera uma versão nova por mês, sem ninguém copiar números à mão.
+
+> Coorte de 2017: **76,2%** das empresas seguem ativas após 1 ano e **37,3%** após 5 anos. Empresas maiores sobrevivem **25 pontos percentuais** a mais (IC 95%: 22,6 a 27,4; p < 0,001).
+
+#### Destaque: assistente com avaliação medida
+
+Respostas sempre com o artigo citado e recusa quando a lei não responde. A avaliação automática compara as buscas: **BM25 60%**, **semântica 95%** e **híbrida 100%** de acerto na recuperação, com **100% de recusas corretas**.
+
 ### Automação e IA aplicada
 
 | Projeto | O que faz | Stack |
@@ -69,16 +79,6 @@ Bacharel em **Ciência da Computação** (UDF, 2026), com **mais de 2 anos traba
 | 💰 [Financeiro](https://lucasvieira-dados.vercel.app/powerbi) | Visão financeira com foco em storytelling e organização visual | Power BI · DAX |
 | 📈 [Comercial](https://lucasvieira-dados.vercel.app/powerbi) | Metas por mês, desempenho da equipe de vendas e dos produtos | Power BI · DAX |
 | 🧾 [DRE](https://lucasvieira-dados.vercel.app/powerbi) | Demonstrativo de resultado para achar onde otimizar recursos | Power BI · DAX · SQL Server |
-
-### Destaque: relatório que se escreve sozinho
-
-O R lê a API do IBGE, ajusta os modelos e faz os testes; o **knitr** escreve cada número, tabela e gráfico dentro do texto; o **LaTeX** monta o PDF. Um script no cron gera uma versão nova por mês, sem ninguém copiar números à mão.
-
-> Coorte de 2017: **76,2%** das empresas seguem ativas após 1 ano e **37,3%** após 5 anos. Empresas maiores sobrevivem **25 pontos percentuais** a mais (IC 95%: 22,6 a 27,4; p < 0,001).
-
-### Destaque: assistente com avaliação medida
-
-Respostas sempre com o artigo citado e recusa quando a lei não responde. A avaliação automática compara as buscas: **BM25 60%**, **semântica 95%** e **híbrida 100%** de acerto na recuperação, com **100% de recusas corretas**.
 
 ---
 
