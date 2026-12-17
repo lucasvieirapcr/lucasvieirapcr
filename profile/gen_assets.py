@@ -177,7 +177,7 @@ def highlights():
     tiles = [
         ("2+", "anos com dados", "GEAP, Telebrás e Alldax", BLUE),
         ("3.300+", "municípios", "integrados no Emitte", CYAN),
-        ("R$ 100 mil", "por mês", "faturados pelo Emitte", AMBER),
+        ("11", "projetos", "de dados, IA e automação", AMBER),
         ("48/48", "webhooks duplicados", "barrados no teste do Hub", GREEN),
     ]
     tw, gap = 205, 13
@@ -237,7 +237,7 @@ PROJECTS = {
     "project-hub.svg": ("ENGENHARIA DE DADOS", "Hub de Integração", "PÚBLICO", "0 eventos perdidos",
                         "Carga incremental de 3 APIs, webhooks com HMAC e arquivos por SFTP com quarentena, com MERGE idempotente no Oracle 23ai.",
                         ["Oracle", "PL/SQL", "Python", "Docker"]),
-    "project-emitte.svg": ("SAAS FISCAL · NFS-E", "Emitte", "EM PRODUÇÃO", "R$ 100 mil por mês",
+    "project-emitte.svg": ("SAAS FISCAL · NFS-E", "Emitte", "EM PRODUÇÃO", "SaaS que já fatura",
                            "Emissão de NFS-e em mais de 3.300 municípios, com fila de lotes, trilha de auditoria (LGPD) e API para integradores.",
                            ["TypeScript", "PostgreSQL", "Stripe"]),
     "project-relatorio.svg": ("ESTATÍSTICA · R", "Relatório automático", "PÚBLICO", "IC 95% · Weibull",

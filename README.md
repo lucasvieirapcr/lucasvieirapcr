@@ -20,7 +20,7 @@
 ## <img src="profile/title-numbers.svg" width="880" alt="02 / Em números" />
 
 <p align="center">
-  <img src="profile/numbers.svg" width="880" alt="2+ anos com dados, 3.300+ municípios no Emitte, R$ 100 mil por mês faturados pelo Emitte e 48 de 48 webhooks duplicados barrados no Hub de Integração" />
+  <img src="profile/numbers.svg" width="880" alt="2+ anos com dados, 3.300+ municípios no Emitte, 11 projetos de dados, IA e automação e 48 de 48 webhooks duplicados barrados no Hub de Integração" />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos em destaque" />
