@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img">
+<title>Obrigado pela visita</title>
+<defs><linearGradient id="wv" x1="0" x2="1"><stop offset="0" stop-color="#3b4dff"/><stop offset="1" stop-color="#22c3e6"/></linearGradient><style>@keyframes bl{50%{opacity:0}} .cur{animation:bl 1s steps(1) infinite}</style></defs>
+
+<text x="600" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#8b95b8"><tspan fill="#3ddc97">✓ pipeline ok</tspan> · <tspan fill="#e8ecff" font-weight="700">obrigado pela visita</tspan></text>
+<rect class="cur" x="758" y="40" width="8" height="15" fill="#22c3e6"/>
+<path d="M0 110 C 200 80, 400 140, 600 110 S 1000 80, 1200 105 V170 H0 Z" fill="url(#wv)" fill-opacity=".35"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 110 C 200 80, 400 140, 600 110 S 1000 80, 1200 105 V170 H0 Z;M0 125 C 250 150, 450 95, 700 120 S 1050 150, 1200 120 V170 H0 Z;M0 110 C 200 80, 400 140, 600 110 S 1000 80, 1200 105 V170 H0 Z"/></path>
+<path d="M0 125 C 250 150, 450 95, 700 120 S 1050 150, 1200 120 V170 H0 Z" fill="url(#wv)" fill-opacity=".75"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 125 C 250 150, 450 95, 700 120 S 1050 150, 1200 120 V170 H0 Z;M0 110 C 200 80, 400 140, 600 110 S 1000 80, 1200 105 V170 H0 Z;M0 125 C 250 150, 450 95, 700 120 S 1050 150, 1200 120 V170 H0 Z"/></path>
+
+</svg>

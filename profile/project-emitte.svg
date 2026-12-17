@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img">
+<title>Emitte: Emissão de NFS-e em mais de 3.300 municípios, com fila de lotes, trilha de auditoria (LGPD) e API para integradores.</title>
+<defs><radialGradient id="gl" cx=".9" cy="0" r=".8"><stop offset="0" stop-color="#3b4dff" stop-opacity=".22"/><stop offset="1" stop-color="#3b4dff" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="598" height="328" rx="16" fill="#10172c" stroke="#233052" stroke-width="1.5"/>
+<rect x="1" y="1" width="598" height="328" rx="16" fill="url(#gl)"/>
+<rect x="28" y="1" width="70" height="3" rx="1.5" fill="#5b6cff"/>
+<text x="30" y="52" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#22c3e6" letter-spacing="2.4">SAAS FISCAL · NFS-E</text>
+<rect x="446" y="30" width="126" height="30" rx="15" fill="#ffb020" fill-opacity=".12" stroke="#ffb020" stroke-opacity=".55"/><circle cx="462" cy="45" r="4.5" fill="#ffb020"/><text x="474" y="50" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#ffb020">EM PRODUÇÃO</text>
+<text x="28" y="106" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" fill="#e8ecff">Emitte</text>
+<rect x="28" y="124" width="166" height="28" rx="8" fill="#ffb020" fill-opacity=".1" stroke="#ffb020" stroke-opacity=".5"/><text x="41" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#ffb020">R$ 100 mil por mês</text>
+<text x="28" y="190" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#8b95b8">Emissão de NFS-e em mais de 3.300 municípios, com</text>
+<text x="28" y="217" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#8b95b8">fila de lotes, trilha de auditoria (LGPD) e API</text>
+<text x="28" y="244" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#8b95b8">para integradores.</text>
+<rect x="28" y="272" width="104" height="30" rx="15" fill="#5b6cff" fill-opacity=".1" stroke="#5b6cff" stroke-opacity=".45"/><text x="41" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e8ecff">TypeScript</text>
+<rect x="142" y="272" width="104" height="30" rx="15" fill="#5b6cff" fill-opacity=".1" stroke="#5b6cff" stroke-opacity=".45"/><text x="155" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e8ecff">PostgreSQL</text>
+<rect x="256" y="272" width="73" height="30" rx="15" fill="#5b6cff" fill-opacity=".1" stroke="#5b6cff" stroke-opacity=".45"/><text x="269" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e8ecff">Stripe</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img">
+<title>Simulador da Reforma: Simula a CBS e o IBS de 2026 a 2033 para empresas do Lucro Presumido e do Simples Nacional.</title>
+<defs><radialGradient id="gl" cx=".9" cy="0" r=".8"><stop offset="0" stop-color="#3b4dff" stop-opacity=".22"/><stop offset="1" stop-color="#3b4dff" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="598" height="328" rx="16" fill="#10172c" stroke="#233052" stroke-width="1.5"/>
+<rect x="1" y="1" width="598" height="328" rx="16" fill="url(#gl)"/>
+<rect x="28" y="1" width="70" height="3" rx="1.5" fill="#5b6cff"/>
+<text x="30" y="52" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#22c3e6" letter-spacing="2.4">TRIBUTÁRIO · CBS/IBS</text>
+<rect x="493" y="30" width="79" height="30" rx="15" fill="#22c3e6" fill-opacity=".12" stroke="#22c3e6" stroke-opacity=".55"/><circle cx="509" cy="45" r="4.5" fill="#22c3e6"/><text x="521" y="50" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#22c3e6">NO AR</text>
+<text x="28" y="106" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" fill="#e8ecff">Simulador da Reforma</text>
+<text x="28" y="156" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#8b95b8">Simula a CBS e o IBS de 2026 a 2033 para empresas</text>
+<text x="28" y="183" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#8b95b8">do Lucro Presumido e do Simples Nacional.</text>
+<rect x="28" y="272" width="104" height="30" rx="15" fill="#5b6cff" fill-opacity=".1" stroke="#5b6cff" stroke-opacity=".45"/><text x="41" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e8ecff">JavaScript</text>
+<rect x="142" y="272" width="49" height="30" rx="15" fill="#5b6cff" fill-opacity=".1" stroke="#5b6cff" stroke-opacity=".45"/><text x="155" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e8ecff">API</text>
+<rect x="201" y="272" width="49" height="30" rx="15" fill="#5b6cff" fill-opacity=".1" stroke="#5b6cff" stroke-opacity=".45"/><text x="214" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e8ecff">MCP</text>
+</svg>
