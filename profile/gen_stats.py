@@ -43,7 +43,7 @@ query($login: String!) {
 }
 """
 
-IGNORE = {"HTML", "CSS", "Makefile", "Dockerfile", "Shell", "Batchfile", "PowerShell"}
+IGNORE = {"HTML", "CSS", "SCSS", "Less", "Makefile", "Dockerfile", "Shell", "Batchfile", "PowerShell"}
 MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 RAMP = ["#161f3b", "#22307a", "#3343c4", "#5b6cff", "#22c3e6"]
 
@@ -64,12 +64,12 @@ def fetch():
 def stats_card(user):
     cc = user["contributionsCollection"]
     repos = user["repositories"]
-    stars = sum(r["stargazerCount"] for r in repos["nodes"])
+    active = sum(1 for wk in cc["contributionCalendar"]["weeks"] for d in wk["contributionDays"] if d["contributionCount"])
     tiles = [
         (cc["contributionCalendar"]["totalContributions"], "contribuições", "nos últimos 12 meses", BLUE),
         (cc["totalCommitContributions"], "commits", "nos últimos 12 meses", CYAN),
         (repos["totalCount"], "repositórios", "próprios, sem forks", GREEN),
-        (stars, "estrelas", "somando os repositórios", AMBER),
+        (active, "dias ativos", "com alguma contribuição", AMBER),
     ]
     w, h, tw, gap = 880, 150, 205, 13
     parts = []
