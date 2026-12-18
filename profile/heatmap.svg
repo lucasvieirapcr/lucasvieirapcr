@@ -385,6 +385,7 @@
 <rect x="894" y="94" width="13" height="13" rx="3" fill="#22307a"><title>2026-12-15: 23</title></rect>
 <rect x="894" y="110" width="13" height="13" rx="3" fill="#22307a"><title>2026-12-16: 8</title></rect>
 <rect x="894" y="126" width="13" height="13" rx="3" fill="#22307a"><title>2026-12-17: 15</title></rect>
+<rect x="894" y="142" width="13" height="13" rx="3" fill="#161f3b"><title>2026-12-18: 0</title></rect>
 <text x="24" y="88" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b95b8">seg</text>
 <text x="24" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b95b8">qua</text>
 <text x="24" y="152" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b95b8">sex</text>
